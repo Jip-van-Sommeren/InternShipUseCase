@@ -28,9 +28,9 @@ internshipusecase/
 │   ├── invalid-key.png
 │   └── loading.png
 │
-├── docker-compose.yml
 ├── .env
 ├── .gitignore
+├── docker-compose.yml
 └── README.md
 
 
@@ -149,6 +149,4 @@ This project is created for educational purposes.
 
 ## Contributors
 
-- Your Name - Full Stack Development
-
-**Made with ❤️ using React, FastAPI, and Azure OpenAI**
+- Jip van Sommeren
